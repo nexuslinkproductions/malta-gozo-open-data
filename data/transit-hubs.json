@@ -1,0 +1,1734 @@
+{
+  "metadata": {
+    "title": "Malta & Gozo Tallinja Public Transport Hubs and Ferry Handoffs",
+    "license": "MIT",
+    "timezone": "Europe/Malta",
+    "timetableReference": "Winter 2026-27",
+    "hubCount": 14,
+    "liveToolUrl": "https://www.maltakings.com/visit"
+  },
+  "hubs": [
+    {
+      "id": "valletta",
+      "name": "Valletta",
+      "shortName": "Valletta",
+      "island": "Malta",
+      "areaLabel": "Capital & Main Terminus",
+      "stopHint": "Triton Fountain Terminus (Zones A, B and C)",
+      "stopRef": "3649 / Terminus",
+      "lat": 35.8957,
+      "lon": 14.5091,
+      "summary": "Central hub for almost every Malta route, plus two harbour ferry piers and the Gozo Highspeed fast ferry.",
+      "firstLastGuidance": "First departures from 05:15 to 05:45; main day services finish around 22:30 to 23:00; N13 extends night links toward St Julian's.",
+      "travelTimes": [
+        {
+          "to": "Airport (MLA)",
+          "duration": "20 to 30 min",
+          "via": "TD4 / 74"
+        },
+        {
+          "to": "Sliema",
+          "duration": "15 to 25 min bus / 5 min ferry",
+          "via": "13, 14, 16 / Harbour Ferry"
+        },
+        {
+          "to": "Mdina",
+          "duration": "30 to 35 min",
+          "via": "51, 52, 53"
+        },
+        {
+          "to": "Cirkewwa Ferry",
+          "duration": "55 to 75 min",
+          "via": "X300 / 41, 42"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "13 / 14 / 16",
+          "destination": "Msida, Gzira, Sliema, St Julian's & Paceville",
+          "travelTime": "20 to 35 min",
+          "frequency": "Every 10 to 15 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "41 / 42",
+          "destination": "Mosta, Bugibba, Mellieha & Cirkewwa Ferry",
+          "travelTime": "60 to 75 min",
+          "frequency": "Every 15 to 20 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "51 / 52 / 53",
+          "destination": "Mdina, Rabat & Dingli",
+          "travelTime": "30 to 40 min",
+          "frequency": "Every 15 to 20 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "81 / 85",
+          "destination": "Paola, Zejtun & Marsaxlokk",
+          "travelTime": "35 to 45 min",
+          "frequency": "Every 20 to 30 min",
+          "kind": "day"
+        },
+        {
+          "code": "71 / 74",
+          "destination": "Zurrieq & Blue Grotto (74)",
+          "travelTime": "35 to 45 min",
+          "frequency": "Every 30 to 60 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD4",
+          "destination": "Malta Airport (MLA) to Valletta & Lascaris Fast Ferry",
+          "travelTime": "20 min",
+          "frequency": "Every 30 min",
+          "kind": "direct",
+          "note": "EUR 3.00 direct fare"
+        },
+        {
+          "code": "TD10",
+          "destination": "Valletta to Marsaxlokk (Sundays & Market)",
+          "travelTime": "25 min",
+          "frequency": "Peak Sunday frequency",
+          "kind": "direct",
+          "note": "Direct market express"
+        },
+        {
+          "code": "TD13",
+          "destination": "Valletta to St Julian's, Pembroke & Bugibba",
+          "travelTime": "30 to 45 min",
+          "frequency": "Every 30 min",
+          "kind": "direct"
+        },
+        {
+          "code": "X300",
+          "destination": "Valletta direct corridor to Mellieha & Cirkewwa",
+          "travelTime": "50 min",
+          "frequency": "Timed limited-stop runs",
+          "kind": "direct",
+          "note": "Verified on 47 stops"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "TD4",
+          "destination": "Direct to/from Malta Airport (replaces legacy X4)",
+          "travelTime": "20 min",
+          "frequency": "Every 30 min",
+          "kind": "airport"
+        },
+        {
+          "code": "X4",
+          "destination": "Legacy code retired, use TD4 or Route 88",
+          "travelTime": "20 to 35 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N13",
+          "destination": "Valletta to Sliema, St Julian's & Paceville",
+          "travelTime": "25 min",
+          "frequency": "Late evening & weekend night",
+          "kind": "night"
+        },
+        {
+          "code": "N91",
+          "destination": "South corridor linking Paceville, Valletta & Marsaxlokk",
+          "travelTime": "45 min",
+          "frequency": "Verify in Tallinja app",
+          "kind": "night"
+        }
+      ],
+      "ferryConnection": {
+        "label": "Gozo Highspeed Fast Ferry + Harbour Ferries",
+        "operator": "Lascaris Wharf (south side) & Marsamxett (north side)",
+        "crossingTime": "45 min to Gozo / 5 to 10 min Harbour",
+        "frequency": "Fast Ferry hourly 06:45 to 22:45; Harbour every 30 min",
+        "note": "Take the Barrakka Lift down from Upper Barrakka Gardens to reach Lascaris Wharf for Gozo and Three Cities boats."
+      }
+    },
+    {
+      "id": "airport-mla",
+      "name": "Airport (MLA)",
+      "shortName": "Airport (MLA)",
+      "island": "Malta",
+      "areaLabel": "Luqa Arrivals Forecourt",
+      "stopHint": "Airport 1 (TD1/TD4/TD5), Airport 1A (TD2/TD3), Airport 2/3 (standard)",
+      "stopRef": "2550 / 6438 / 2551",
+      "lat": 35.8495,
+      "lon": 14.4959,
+      "summary": "Direct limited-stop TD coaches connect Arrivals straight to Valletta, Sliema, St Julian's, Bugibba and the Cirkewwa Gozo Ferry.",
+      "firstLastGuidance": "Airport Direct runs from approx. 05:30 to 23:30 (TD1/TD2/TD3/TD4); check tallinja app for late flight arrivals.",
+      "travelTimes": [
+        {
+          "to": "Valletta / Fast Ferry",
+          "duration": "20 min",
+          "via": "TD4"
+        },
+        {
+          "to": "St Julian's / Paceville",
+          "duration": "25 to 30 min",
+          "via": "TD2"
+        },
+        {
+          "to": "Sliema Ferries",
+          "duration": "30 to 35 min",
+          "via": "TD3"
+        },
+        {
+          "to": "Cirkewwa (Gozo Ferry)",
+          "duration": "55 to 65 min",
+          "via": "TD1"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "201",
+          "destination": "Airport to Blue Grotto, Hagar Qim, Dingli & Rabat/Mdina",
+          "travelTime": "45 to 55 min",
+          "frequency": "Hourly",
+          "kind": "day",
+          "note": "Scenic south/west coast link"
+        },
+        {
+          "code": "119",
+          "destination": "Airport to Marsaxlokk & Marsaskala",
+          "travelTime": "20 to 35 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "88 / 117",
+          "destination": "Airport to Paola, Valletta (88) or Zurrieq/Mqabba",
+          "travelTime": "25 to 35 min",
+          "frequency": "Every 30 to 60 min",
+          "kind": "day"
+        },
+        {
+          "code": "135",
+          "destination": "Airport to Mater Dei & University",
+          "travelTime": "30 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD1",
+          "destination": "Airport to Rabat, Bugibba, Mellieha & Cirkewwa Gozo Ferry",
+          "travelTime": "60 min",
+          "frequency": "Hourly, EUR 3.50",
+          "kind": "direct"
+        },
+        {
+          "code": "TD2",
+          "destination": "Airport to St Julian's, Paceville & Pembroke",
+          "travelTime": "25 min",
+          "frequency": "Every 30 min, EUR 3.00",
+          "kind": "direct"
+        },
+        {
+          "code": "TD3",
+          "destination": "Airport to Gzira, Sliema Ferries & St Julian's",
+          "travelTime": "30 min",
+          "frequency": "Every 30 min, EUR 3.00",
+          "kind": "direct"
+        },
+        {
+          "code": "TD4",
+          "destination": "Airport to Valletta Terminus & Gozo Fast Ferry Pier",
+          "travelTime": "20 min",
+          "frequency": "Every 30 min, EUR 3.00",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "X1",
+          "destination": "Legacy code retired, replaced by TD1 (and TD4 via fast ferry)",
+          "travelTime": "60 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        },
+        {
+          "code": "X2",
+          "destination": "Legacy code retired, replaced by TD2 and TD3",
+          "travelTime": "25 to 35 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        },
+        {
+          "code": "X3",
+          "destination": "Legacy code retired, replaced by TD1 and TD5",
+          "travelTime": "40 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        },
+        {
+          "code": "X4",
+          "destination": "Legacy code retired, replaced by TD4 and Route 88",
+          "travelTime": "20 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N13",
+          "destination": "Connect via Valletta / St Julian's after 23:00 if TD finishes",
+          "travelTime": "Via transfer",
+          "frequency": "Night transfer note",
+          "kind": "night"
+        }
+      ],
+      "ferryConnection": {
+        "label": "Fastest Route from Airport to Gozo",
+        "operator": "TD4 + Gozo Highspeed (foot) OR TD1 + Gozo Channel (all weather)",
+        "crossingTime": "45 min Fast Ferry / 25 min Car Ferry",
+        "frequency": "Every 30 to 60 min daylight hours",
+        "note": "For rough sea days, take TD1 straight to Cirkewwa so you board the larger Gozo Channel vessels."
+      }
+    },
+    {
+      "id": "sliema",
+      "name": "Sliema",
+      "shortName": "Sliema",
+      "island": "Malta",
+      "areaLabel": "The Strand & Ferries",
+      "stopHint": "Tas-Sliema Ferries 1 to 4 (opposite Marks & Spencer / harbour pier)",
+      "stopRef": "2578 / 2579 / 2580 / 2581",
+      "lat": 35.9088,
+      "lon": 14.5042,
+      "summary": "Malta's busiest seafront transfer point connecting coastal north buses, St Julian's, Valletta ferries and TD3 airport coaches.",
+      "firstLastGuidance": "Day routes run approx. 05:30 to 23:00; N13 keeps Sliema linked to Valletta and Paceville late into the night.",
+      "travelTimes": [
+        {
+          "to": "Valletta",
+          "duration": "5 min ferry / 20 min bus",
+          "via": "Harbour Ferry / 13, 14, 16"
+        },
+        {
+          "to": "St Julian's / Paceville",
+          "duration": "12 to 18 min",
+          "via": "13, 14, 16, N13"
+        },
+        {
+          "to": "Airport (MLA)",
+          "duration": "30 to 35 min",
+          "via": "TD3"
+        },
+        {
+          "to": "Cirkewwa / Golden Bay",
+          "duration": "50 to 60 min",
+          "via": "222 / 225"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "13 / 14 / 16",
+          "destination": "Balluta, St Julian's, Paceville & Valletta",
+          "travelTime": "12 to 22 min",
+          "frequency": "Every 10 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "222",
+          "destination": "St Julian's, Bugibba, Mellieha & Cirkewwa Ferry",
+          "travelTime": "55 min",
+          "frequency": "Every 30 min",
+          "kind": "day"
+        },
+        {
+          "code": "225",
+          "destination": "Naxxar, Mosta, Ghajn Tuffieha & Golden Bay",
+          "travelTime": "50 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "202 / 203",
+          "destination": "Mdina/Rabat (202) or Bugibba inland (203)",
+          "travelTime": "35 to 45 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD3",
+          "destination": "Direct to/from Malta Airport (MLA)",
+          "travelTime": "30 min",
+          "frequency": "Every 30 min, EUR 3.00",
+          "kind": "direct"
+        },
+        {
+          "code": "212",
+          "destination": "Coastal express to Bugibba & Qawra",
+          "travelTime": "35 min",
+          "frequency": "Every 30 min",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "TD3",
+          "destination": "Sliema Ferries 3 direct to Airport 1A",
+          "travelTime": "30 min",
+          "frequency": "Every 30 min",
+          "kind": "airport"
+        },
+        {
+          "code": "X2",
+          "destination": "Legacy code retired, replaced by TD3 / TD2",
+          "travelTime": "30 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N13",
+          "destination": "Valletta via Gzira, Sliema Ferries & Paceville",
+          "travelTime": "12 to 20 min",
+          "frequency": "Nightly late service",
+          "kind": "night"
+        },
+        {
+          "code": "N11",
+          "destination": "North coast night run toward Bugibba & Cirkewwa",
+          "travelTime": "50 min",
+          "frequency": "Fri & Sat nights",
+          "kind": "night"
+        }
+      ],
+      "ferryConnection": {
+        "label": "Valletta Harbour Ferry (Marsamxett Crossing)",
+        "operator": "Valletta Ferry Services (The Strand)",
+        "crossingTime": "5 to 8 min",
+        "frequency": "Every 30 min, 06:45 to 23:45",
+        "note": "Beats peak-hour traffic around Msida Creek; EUR 3 adult day single, EUR 3.50 after 19:30."
+      }
+    },
+    {
+      "id": "st-julians-paceville",
+      "name": "St Julian's & Paceville",
+      "shortName": "St Julian's",
+      "island": "Malta",
+      "areaLabel": "Spinola, Portomaso & Nightlife",
+      "stopHint": "Paceville (Dragonara / Paceville 2034) and San Giljan Balluta / Ross",
+      "stopRef": "2034 / 2035 / 0922",
+      "lat": 35.9252,
+      "lon": 14.4913,
+      "summary": "Malta's main nightlife, hotel and dining hub and the primary anchor for Tallinja night routes N11, N13 and N48.",
+      "firstLastGuidance": "Standard routes run 05:30 to 23:00. Night buses N11, N13 and N48 run late on Fridays, Saturdays and holiday eves.",
+      "travelTimes": [
+        {
+          "to": "Sliema Ferries",
+          "duration": "10 to 15 min",
+          "via": "13, 14, 16, N13"
+        },
+        {
+          "to": "Valletta",
+          "duration": "22 to 30 min",
+          "via": "13, 14, 16, N13"
+        },
+        {
+          "to": "Airport (MLA)",
+          "duration": "25 min",
+          "via": "TD2"
+        },
+        {
+          "to": "Cirkewwa Ferry",
+          "duration": "45 to 55 min",
+          "via": "222 / N11"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "13 / 14 / 16",
+          "destination": "Sliema, Gzira, Msida & Valletta",
+          "travelTime": "15 to 30 min",
+          "frequency": "Every 10 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "120",
+          "destination": "Pembroke, San Gwann, University & Paola",
+          "travelTime": "25 to 40 min",
+          "frequency": "Every 30 min",
+          "kind": "day"
+        },
+        {
+          "code": "222 / 225",
+          "destination": "Bugibba, Mellieha, Cirkewwa (222) / Golden Bay (225)",
+          "travelTime": "45 to 55 min",
+          "frequency": "Every 30 to 60 min",
+          "kind": "day"
+        },
+        {
+          "code": "202",
+          "destination": "Mosta, Rabat & Mdina",
+          "travelTime": "40 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD2",
+          "destination": "Paceville & St Julian's direct to Airport (MLA)",
+          "travelTime": "25 min",
+          "frequency": "Every 30 min, EUR 3.00",
+          "kind": "direct"
+        },
+        {
+          "code": "TD13",
+          "destination": "Coast direct to Valletta or Bugibba/Qawra",
+          "travelTime": "20 to 30 min",
+          "frequency": "Every 30 min",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "TD2",
+          "destination": "Stops at Paceville/Dragonara straight to Airport 1A",
+          "travelTime": "25 min",
+          "frequency": "Every 30 min",
+          "kind": "airport"
+        },
+        {
+          "code": "X2",
+          "destination": "Legacy code retired, replaced by TD2",
+          "travelTime": "25 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N13",
+          "destination": "Sliema, Gzira, Msida & Valletta",
+          "travelTime": "20 min",
+          "frequency": "Daily late / weekend night",
+          "kind": "night"
+        },
+        {
+          "code": "N11",
+          "destination": "Bugibba, Mellieha & Cirkewwa Ferry",
+          "travelTime": "50 min",
+          "frequency": "Fri & Sat nights",
+          "kind": "night"
+        },
+        {
+          "code": "N48",
+          "destination": "San Gwann, Mosta & Bugibba / Qawra",
+          "travelTime": "45 min",
+          "frequency": "Fri & Sat nights",
+          "kind": "night"
+        },
+        {
+          "code": "N91",
+          "destination": "South route toward Valletta, Paola & Marsaxlokk",
+          "travelTime": "45 to 55 min",
+          "frequency": "Verify in Tallinja app",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "cirkewwa",
+      "name": "Cirkewwa Ferry",
+      "shortName": "Cirkewwa",
+      "island": "Malta",
+      "areaLabel": "Northern Terminal for Gozo & Comino",
+      "stopHint": "Ic-Cirkewwa 1 (adjacent to Gozo Channel boarding lanes)",
+      "stopRef": "3205 / 0001",
+      "lat": 35.9877,
+      "lon": 14.3288,
+      "summary": "Main north-island gateway linking Malta buses directly with the 24-hour Gozo Channel ferry and Comino boat shuttles.",
+      "firstLastGuidance": "Day buses run approx. 05:15 to 23:00; Gozo Channel sails day and night; N11 serves late weekend nights.",
+      "travelTimes": [
+        {
+          "to": "Mgarr Harbour (Gozo)",
+          "duration": "25 min ferry",
+          "via": "Gozo Channel"
+        },
+        {
+          "to": "Golden Bay",
+          "duration": "25 min",
+          "via": "101"
+        },
+        {
+          "to": "Sliema / St Julian's",
+          "duration": "50 to 60 min",
+          "via": "222 / N11"
+        },
+        {
+          "to": "Airport (MLA)",
+          "duration": "55 to 65 min",
+          "via": "TD1"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "41 / 42",
+          "destination": "Mellieha, Bugibba bypass, Mosta & Valletta",
+          "travelTime": "65 to 75 min",
+          "frequency": "Every 15 to 20 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "101",
+          "destination": "Mellieha, Popeye Village, Golden Bay & Mgarr (Malta)",
+          "travelTime": "30 to 40 min",
+          "frequency": "Every 30 to 60 min",
+          "kind": "day"
+        },
+        {
+          "code": "221",
+          "destination": "Mellieha, Xemxija & Bugibba / Qawra",
+          "travelTime": "35 min",
+          "frequency": "Every 30 min",
+          "kind": "day"
+        },
+        {
+          "code": "222",
+          "destination": "Mellieha, St Julian's & Sliema Ferries",
+          "travelTime": "55 min",
+          "frequency": "Every 30 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD1",
+          "destination": "Direct to Bugibba, Rabat & Airport (MLA)",
+          "travelTime": "60 min",
+          "frequency": "Hourly, EUR 3.50",
+          "kind": "direct"
+        },
+        {
+          "code": "X300",
+          "destination": "Limited-stop Valletta express corridor",
+          "travelTime": "50 min",
+          "frequency": "Timed daily departures",
+          "kind": "direct"
+        },
+        {
+          "code": "X1A",
+          "destination": "University / Msida peak student corridor",
+          "travelTime": "55 min",
+          "frequency": "Term-time / peak runs",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "TD1",
+          "destination": "Cirkewwa 1 straight to Airport 1 (replaces X1)",
+          "travelTime": "60 min",
+          "frequency": "Hourly",
+          "kind": "airport"
+        },
+        {
+          "code": "X1",
+          "destination": "Legacy code retired, replaced by TD1",
+          "travelTime": "60 min",
+          "frequency": "Legacy reference",
+          "kind": "legacy"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N11",
+          "destination": "Mellieha, Bugibba, St Julian's & Paceville",
+          "travelTime": "55 min",
+          "frequency": "Fri & Sat nights",
+          "kind": "night"
+        }
+      ],
+      "ferryConnection": {
+        "label": "Gozo Channel Car & Foot Ferry + Comino Boats",
+        "operator": "Gozo Channel (all weather, 24/7)",
+        "crossingTime": "25 min to Mgarr (20 min Comino)",
+        "frequency": "Every 30 to 45 min day, hourly night",
+        "note": "No ticket is checked heading to Gozo; buy and validate your return ticket at Mgarr on the way back."
+      }
+    },
+    {
+      "id": "mgarr-gozo",
+      "name": "Mgarr Harbour (Gozo)",
+      "shortName": "Mgarr (Gozo)",
+      "island": "Gozo",
+      "areaLabel": "Gozo Ferry Arrival Port",
+      "stopHint": "Vapur stop right outside the ferry terminal exit (Routes 301, 303, 322, 323)",
+      "stopRef": "Vapur / 1775",
+      "lat": 36.0252,
+      "lon": 14.2998,
+      "summary": "Every Gozo Channel and Gozo Highspeed arrival docks here. Bus 301 meets sailings straight up to Victoria.",
+      "firstLastGuidance": "First Gozo buses depart around 05:30; last 301 from Mgarr to Victoria leaves at 23:45 to meet the 23:15 Cirkewwa ferry.",
+      "travelTimes": [
+        {
+          "to": "Victoria (Rabat)",
+          "duration": "15 min",
+          "via": "301 / 303 / 323"
+        },
+        {
+          "to": "Ramla Bay",
+          "duration": "22 min",
+          "via": "322 direct"
+        },
+        {
+          "to": "Marsalforn Bay",
+          "duration": "30 min",
+          "via": "322 direct"
+        },
+        {
+          "to": "Valletta Fast Ferry",
+          "duration": "45 min ferry",
+          "via": "Gozo Highspeed"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "301",
+          "destination": "Victoria via Ghajnsielem & Xewkija",
+          "travelTime": "15 min",
+          "frequency": "Every 15 to 30 min, timed to ferries",
+          "kind": "day"
+        },
+        {
+          "code": "303",
+          "destination": "Victoria via Qala, Nadur & Xaghra",
+          "travelTime": "25 min",
+          "frequency": "Every 45 min",
+          "kind": "day"
+        },
+        {
+          "code": "322",
+          "destination": "Marsalforn via Nadur, Ramla Bay & Xaghra (bypasses Victoria)",
+          "travelTime": "30 min",
+          "frequency": "Every 90 min",
+          "kind": "day"
+        },
+        {
+          "code": "323",
+          "destination": "Victoria via Ghajnsielem & Xewkija village",
+          "travelTime": "20 min",
+          "frequency": "About hourly",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "301",
+          "destination": "Direct ferry-timed shuttle to Victoria Terminus",
+          "travelTime": "15 min",
+          "frequency": "Synced to arrivals",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "Fast Ferry + TD4",
+          "destination": "45 min boat to Valletta + 20 min TD4 bus to Airport",
+          "travelTime": "75 to 85 min total",
+          "frequency": "Hourly daylight",
+          "kind": "airport"
+        },
+        {
+          "code": "Channel + TD1",
+          "destination": "25 min boat to Cirkewwa + 60 min TD1 bus to Airport",
+          "travelTime": "95 to 105 min total",
+          "frequency": "Hourly",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N301",
+          "destination": "Late ferry-connection service between Mgarr and Victoria",
+          "travelTime": "15 min",
+          "frequency": "Last run 23:45 (check N301)",
+          "kind": "night"
+        }
+      ],
+      "ferryConnection": {
+        "label": "Gozo Channel + Gozo Highspeed Fast Ferry",
+        "operator": "Both terminals share Mgarr Harbour quay",
+        "crossingTime": "25 min to Cirkewwa / 45 min to Valletta",
+        "frequency": "Channel every 30 to 45 min; Fast Ferry hourly 06:45 to 22:45",
+        "note": "Foot passengers buy Gozo Channel return tickets inside Mgarr Terminal before boarding back to Malta."
+      }
+    },
+    {
+      "id": "victoria-gozo",
+      "name": "Victoria (Rabat, Gozo)",
+      "shortName": "Victoria (Gozo)",
+      "island": "Gozo",
+      "areaLabel": "Gozo Capital Bus Terminus",
+      "stopHint": "Victoria Main Bus Terminus (Bays 1 to 4, off Republic Street / Park)",
+      "stopRef": "1695 / 1697",
+      "lat": 36.0431,
+      "lon": 14.2409,
+      "summary": "Spoke hub for every village and bay in Gozo, two minutes on foot from the Citadel and cafes.",
+      "firstLastGuidance": "Most village routes start 05:30 to 06:00 and run until 19:20 to 21:00; Route 301 to Mgarr runs latest (last bus 23:45 link).",
+      "travelTimes": [
+        {
+          "to": "Mgarr Harbour",
+          "duration": "15 min",
+          "via": "301"
+        },
+        {
+          "to": "Xlendi Bay",
+          "duration": "10 min",
+          "via": "306 / 330"
+        },
+        {
+          "to": "Marsalforn Bay",
+          "duration": "12 min",
+          "via": "310"
+        },
+        {
+          "to": "Ramla Bay / Dwejra",
+          "duration": "20 min",
+          "via": "302 / 311"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "301",
+          "destination": "Mgarr Harbour Ferry Terminal",
+          "travelTime": "15 min",
+          "frequency": "Every 15 to 30 min (Bay 1)",
+          "kind": "day"
+        },
+        {
+          "code": "302",
+          "destination": "Xaghra & Ramla Bay via Nadur",
+          "travelTime": "20 min",
+          "frequency": "Hourly (Bay 2)",
+          "kind": "day"
+        },
+        {
+          "code": "306",
+          "destination": "Munxar & Xlendi Bay",
+          "travelTime": "10 min",
+          "frequency": "Every 45 min",
+          "kind": "day"
+        },
+        {
+          "code": "310",
+          "destination": "Marsalforn, Qbajjar & Xwejni Salt Pans",
+          "travelTime": "12 min",
+          "frequency": "Every 45 min (Bay 2)",
+          "kind": "day"
+        },
+        {
+          "code": "311",
+          "destination": "San Lawrenz & Dwejra Inland Sea",
+          "travelTime": "20 min",
+          "frequency": "Hourly, last 19:20 (Bay 1)",
+          "kind": "day"
+        },
+        {
+          "code": "307 / 308 / 312",
+          "destination": "Xaghra/Ggantija (307), Ta' Pinu/Ghasri (308), Gharb (312)",
+          "travelTime": "12 to 18 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "301",
+          "destination": "Fastest direct trunk link back to Mgarr Ferry",
+          "travelTime": "15 min",
+          "frequency": "Synced to ferries",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "301 + Ferry + TD",
+          "destination": "Reach Mgarr on 301, then Valletta Fast Ferry + TD4 (or Cirkewwa + TD1)",
+          "travelTime": "95 to 115 min total",
+          "frequency": "Every 30 to 60 min",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N301",
+          "destination": "Late connection between Victoria & Mgarr Harbour",
+          "travelTime": "15 min",
+          "frequency": "Evening/night ferry link",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "mdina",
+      "name": "Mdina",
+      "shortName": "Mdina",
+      "island": "Malta",
+      "areaLabel": "Silent City & Rabat Gate",
+      "stopHint": "Ir-Rabat - Mdina (immediately outside the main moat gate)",
+      "stopRef": "0135 / 2570",
+      "lat": 35.8838,
+      "lon": 14.4034,
+      "summary": "Historic hilltop citadel shared with Rabat, served by high-frequency trunk lines from Valletta, Sliema, Mosta and the Airport.",
+      "firstLastGuidance": "Trunk lines 51, 52 and 53 operate approx. 05:30 to 22:30; N52 runs late weekends.",
+      "travelTimes": [
+        {
+          "to": "Valletta",
+          "duration": "30 min",
+          "via": "51, 52, 53"
+        },
+        {
+          "to": "Sliema / St Julian's",
+          "duration": "35 to 40 min",
+          "via": "202"
+        },
+        {
+          "to": "Airport (MLA)",
+          "duration": "35 to 45 min",
+          "via": "201 / TD1 (Rabat)"
+        },
+        {
+          "to": "Dingli Cliffs",
+          "duration": "15 min",
+          "via": "201 / 52"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "51 / 52 / 53",
+          "destination": "Birkirkara, Attard & Valletta Terminus",
+          "travelTime": "30 min",
+          "frequency": "Every 15 min combined",
+          "kind": "day"
+        },
+        {
+          "code": "202",
+          "destination": "Mosta Dome, Naxxar, St Julian's & Sliema",
+          "travelTime": "35 to 45 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "201",
+          "destination": "Dingli Cliffs, Hagar Qim, Blue Grotto & Airport",
+          "travelTime": "45 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "56 / 181 / 182 / 186",
+          "destination": "Buskett, Mater Dei & Bugibba (186)",
+          "travelTime": "20 to 40 min",
+          "frequency": "Every 30 to 60 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD1",
+          "destination": "Rabat/Mdina edge link between Airport & Cirkewwa Ferry",
+          "travelTime": "35 min to Airport",
+          "frequency": "Hourly, EUR 3.50",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "TD1 / 201",
+          "destination": "201 runs directly from Mdina Gate; TD1 stops on the Rabat bypass",
+          "travelTime": "35 to 45 min",
+          "frequency": "Hourly",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N52",
+          "destination": "Late Rabat/Mdina to Valletta corridor",
+          "travelTime": "30 min",
+          "frequency": "Check Tallinja night board",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "marsaxlokk",
+      "name": "Marsaxlokk",
+      "shortName": "Marsaxlokk",
+      "island": "Malta",
+      "areaLabel": "Fishing Harbour & Sunday Market",
+      "stopHint": "Marsaxlokk - Arznell (waterfront promenade, 2 min walk to luzzu harbour)",
+      "stopRef": "0380 / 1547",
+      "lat": 35.8389,
+      "lon": 14.5427,
+      "summary": "South-east harbour village famous for painted luzzu boats, seafood waterfront and the busy Sunday morning fish market.",
+      "firstLastGuidance": "Routes 81 and 85 operate approx. 05:45 to 22:00; TD10 adds peak Sunday direct capacity from Valletta.",
+      "travelTimes": [
+        {
+          "to": "Valletta",
+          "duration": "35 to 45 min (25 min TD10)",
+          "via": "81, 85, TD10"
+        },
+        {
+          "to": "Airport (MLA)",
+          "duration": "20 to 25 min",
+          "via": "119"
+        },
+        {
+          "to": "Marsaskala",
+          "duration": "15 min",
+          "via": "119"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "81",
+          "destination": "Zejtun, Paola & Valletta Terminus",
+          "travelTime": "35 min",
+          "frequency": "Every 30 min",
+          "kind": "day"
+        },
+        {
+          "code": "85",
+          "destination": "Birzebbuga (Pretty Bay), Paola & Valletta",
+          "travelTime": "45 min",
+          "frequency": "Every 30 to 45 min",
+          "kind": "day"
+        },
+        {
+          "code": "119",
+          "destination": "Marsaskala, Zejtun & Airport (MLA)",
+          "travelTime": "20 to 25 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "210",
+          "destination": "Birzebbuga, Ghaxaq & Mater Dei Hospital",
+          "travelTime": "40 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD10",
+          "destination": "Valletta direct express for Marsaxlokk market",
+          "travelTime": "25 min",
+          "frequency": "Sundays & busy market hours",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "119",
+          "destination": "Direct south-east route to Airport (MLA)",
+          "travelTime": "22 min",
+          "frequency": "Hourly",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N91",
+          "destination": "Planned late-night south corridor (Marsaxlokk / Valletta / Paceville)",
+          "travelTime": "45 min",
+          "frequency": "Verify in Tallinja app",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "golden-bay-mellieha",
+      "name": "Golden Bay / Mellieha",
+      "shortName": "Golden Bay / Mellieha",
+      "island": "Malta",
+      "areaLabel": "North-West Sandy Bays",
+      "stopHint": "Ghajn Tuffieha - Mixquqa (Golden Bay) & Il-Mellieha - Adenau",
+      "stopRef": "1121 / 0977",
+      "lat": 35.9274,
+      "lon": 14.3543,
+      "summary": "Malta's headline red-gold sandy beaches, linked along the west coast by Route 101 and directly to Sliema, Bugibba and Valletta.",
+      "firstLastGuidance": "Day buses run approx. 05:30 to 22:30; Mellieha village keeps N11 night access on Fridays and Saturdays.",
+      "travelTimes": [
+        {
+          "to": "Cirkewwa Ferry",
+          "duration": "20 to 25 min",
+          "via": "101 / 41, 42, 222"
+        },
+        {
+          "to": "Sliema / St Julian's",
+          "duration": "45 to 55 min",
+          "via": "225 (Golden Bay) / 222 (Mellieha)"
+        },
+        {
+          "to": "Valletta",
+          "duration": "55 min",
+          "via": "44 (Golden Bay) / 41, 42, X300 (Mellieha)"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "44",
+          "destination": "Golden Bay to Mgarr (Malta), Mosta & Valletta",
+          "travelTime": "55 min",
+          "frequency": "Every 30 to 45 min",
+          "kind": "day"
+        },
+        {
+          "code": "101",
+          "destination": "Golden Bay, Ghajn Tuffieha, Mellieha, Popeye Village & Cirkewwa",
+          "travelTime": "25 to 35 min",
+          "frequency": "Every 30 to 60 min (extra summer)",
+          "kind": "day"
+        },
+        {
+          "code": "225",
+          "destination": "Golden Bay to Mosta, Naxxar, St Julian's & Sliema",
+          "travelTime": "50 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "41 / 42 / 222",
+          "destination": "Mellieha village & Ghadira Bay to Valletta or Sliema",
+          "travelTime": "45 to 60 min",
+          "frequency": "Every 15 to 20 min combined",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [
+        {
+          "code": "TD1",
+          "destination": "Stops in Mellieha en route between Airport & Cirkewwa",
+          "travelTime": "50 min to Airport",
+          "frequency": "Hourly, EUR 3.50",
+          "kind": "direct"
+        },
+        {
+          "code": "X300",
+          "destination": "Mellieha limited-stop link to Valletta",
+          "travelTime": "42 min",
+          "frequency": "Timed daily runs",
+          "kind": "direct"
+        }
+      ],
+      "airportRoutes": [
+        {
+          "code": "TD1",
+          "destination": "From Mellieha village stops straight to Airport (MLA)",
+          "travelTime": "50 min",
+          "frequency": "Hourly",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N11",
+          "destination": "Mellieha & Cirkewwa back to Bugibba, St Julian's & Paceville",
+          "travelTime": "40 min",
+          "frequency": "Fri & Sat nights",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "xlendi",
+      "name": "Xlendi",
+      "shortName": "Xlendi (Gozo)",
+      "island": "Gozo",
+      "areaLabel": "South-West Cliff Bay",
+      "stopHint": "Ix-Xlendi - Kappar / Grotta (seafront Promenade)",
+      "stopRef": "1829 / 1830",
+      "lat": 36.0323,
+      "lon": 14.2217,
+      "summary": "Dramatic cliff-framed Gozo cove with waterfront dining, watchtower walks and quick 10-minute bus hops from Victoria.",
+      "firstLastGuidance": "Routes 306 and 330 run approx. 06:00 to 21:00; verify last sunset departure back to Victoria before dinner.",
+      "travelTimes": [
+        {
+          "to": "Victoria (Rabat)",
+          "duration": "10 min",
+          "via": "306 / 330"
+        },
+        {
+          "to": "Mgarr Harbour",
+          "duration": "35 min total",
+          "via": "306 + 301"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "306",
+          "destination": "Munxar & Victoria Main Bus Terminus",
+          "travelTime": "10 min",
+          "frequency": "Every 45 min",
+          "kind": "day"
+        },
+        {
+          "code": "330",
+          "destination": "Victoria direct village loop (summer extra runs)",
+          "travelTime": "10 min",
+          "frequency": "Every 45 to 60 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [],
+      "airportRoutes": [
+        {
+          "code": "306 + 301 + Ferry",
+          "destination": "Victoria -> Mgarr -> Valletta Fast Ferry + TD4",
+          "travelTime": "110 min total",
+          "frequency": "Hourly daylight",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "Taxi / Pre-book",
+          "destination": "No regular overnight bus out of Xlendi; last 306/330 ~21:00",
+          "travelTime": "10 min to Victoria",
+          "frequency": "Evening check advised",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "marsalforn",
+      "name": "Marsalforn",
+      "shortName": "Marsalforn (Gozo)",
+      "island": "Gozo",
+      "areaLabel": "North Coast Harbour & Salt Pans",
+      "stopHint": "Marsalforn - Galea / Barda (bayfront promenade)",
+      "stopRef": "1810 / 1809",
+      "lat": 36.071,
+      "lon": 14.2567,
+      "summary": "Gozo's liveliest seaside village, right beside Qbajjar, Xwejni Salt Pans and direct Route 322 coastal links to Ramla Bay.",
+      "firstLastGuidance": "Routes 310 and 322 run approx. 05:45 to 21:00; check last 322 early evening run if bypassing Victoria for the ferry.",
+      "travelTimes": [
+        {
+          "to": "Victoria (Rabat)",
+          "duration": "12 min",
+          "via": "310"
+        },
+        {
+          "to": "Ramla Bay",
+          "duration": "18 min",
+          "via": "322"
+        },
+        {
+          "to": "Mgarr Harbour",
+          "duration": "30 min",
+          "via": "322"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "310",
+          "destination": "Victoria Terminus, Qbajjar & Xwejni Salt Pans",
+          "travelTime": "12 min",
+          "frequency": "Every 45 min",
+          "kind": "day"
+        },
+        {
+          "code": "322",
+          "destination": "Xaghra, Ramla Bay, Nadur & Mgarr Harbour Ferry",
+          "travelTime": "30 min",
+          "frequency": "Every 90 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [],
+      "airportRoutes": [
+        {
+          "code": "322 + Ferry + TD4",
+          "destination": "Mgarr Harbour direct by 322, then Fast Ferry + TD4",
+          "travelTime": "100 min total",
+          "frequency": "Every 90 min",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "Taxi / Pre-book",
+          "destination": "No overnight Gozo coastal bus; last 310 returns to Victoria ~21:00",
+          "travelTime": "12 min to Victoria",
+          "frequency": "Check Tallinja app",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "ramla-bay",
+      "name": "Ramla Bay",
+      "shortName": "Ramla Bay (Gozo)",
+      "island": "Gozo",
+      "areaLabel": "Gozo's Blue Flag Red-Sand Beach",
+      "stopHint": "Ir-Ramla - Ramla (turnaround right behind the dunes)",
+      "stopRef": "2007 / 2018",
+      "lat": 36.0577,
+      "lon": 14.285,
+      "summary": "Gozo's largest sandy beach, served directly from both Mgarr Harbour (322) and Victoria (302) with zero uphill hike required.",
+      "firstLastGuidance": "Check last outbound bus carefully in winter (typically around 18:30 to 20:00). Summer timetable adds later evening beach runs.",
+      "travelTimes": [
+        {
+          "to": "Victoria (Rabat)",
+          "duration": "20 min",
+          "via": "302"
+        },
+        {
+          "to": "Mgarr Harbour",
+          "duration": "22 min",
+          "via": "322"
+        },
+        {
+          "to": "Marsalforn",
+          "duration": "18 min",
+          "via": "322"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "302",
+          "destination": "Nadur & Victoria Main Bus Terminus",
+          "travelTime": "20 min",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "322",
+          "destination": "Xaghra / Marsalforn or Nadur / Mgarr Harbour Ferry",
+          "travelTime": "18 to 22 min",
+          "frequency": "Every 90 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [],
+      "airportRoutes": [
+        {
+          "code": "322 + Ferry + TD",
+          "destination": "Reach Mgarr on 322, then Fast Ferry or Gozo Channel",
+          "travelTime": "95 min total",
+          "frequency": "Every 90 min",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "Daylight only",
+          "destination": "No night bus stops at Ramla Bay; plan departure before dusk",
+          "travelTime": "N/A",
+          "frequency": "Verify last 302/322",
+          "kind": "night"
+        }
+      ]
+    },
+    {
+      "id": "blue-grotto",
+      "name": "Blue Grotto",
+      "shortName": "Blue Grotto",
+      "island": "Malta",
+      "areaLabel": "Wied iz-Zurrieq Sea Caves",
+      "stopHint": "Iz-Zurrieq - Formosa / Gonna & Wied iz-Zurrieq seafront terminus",
+      "stopRef": "1390 / 1389",
+      "lat": 35.8307,
+      "lon": 14.4705,
+      "summary": "Dramatic sea cave viewpoint and morning boat landing on Malta's south coast, paired on Route 201 with Hagar Qim temples.",
+      "firstLastGuidance": "Routes 74 and 201 run approx. 06:00 to 20:30 (extra summer frequency on 74). Morning sun hits the cave water best.",
+      "travelTimes": [
+        {
+          "to": "Airport (MLA)",
+          "duration": "15 to 20 min",
+          "via": "201"
+        },
+        {
+          "to": "Valletta",
+          "duration": "40 min",
+          "via": "74"
+        },
+        {
+          "to": "Hagar Qim / Mdina",
+          "duration": "8 min / 40 min",
+          "via": "201"
+        }
+      ],
+      "dayRoutes": [
+        {
+          "code": "201",
+          "destination": "Airport (MLA), Hagar Qim Temples, Dingli Cliffs & Rabat/Mdina",
+          "travelTime": "18 min to Airport",
+          "frequency": "Hourly",
+          "kind": "day"
+        },
+        {
+          "code": "74",
+          "destination": "Zurrieq, Qormi & Valletta Terminus",
+          "travelTime": "40 min",
+          "frequency": "Every 30 to 60 min (extra summer)",
+          "kind": "day"
+        },
+        {
+          "code": "71",
+          "destination": "Zurrieq village centre to Valletta",
+          "travelTime": "35 min",
+          "frequency": "Every 30 min",
+          "kind": "day"
+        }
+      ],
+      "directRoutes": [],
+      "airportRoutes": [
+        {
+          "code": "201",
+          "destination": "Direct scenic bus from Airport 2/3 to Blue Grotto",
+          "travelTime": "18 min",
+          "frequency": "Hourly",
+          "kind": "airport"
+        }
+      ],
+      "nightRoutes": [
+        {
+          "code": "N71",
+          "destination": "Late Zurrieq link from Valletta (does not descend to boat pier)",
+          "travelTime": "30 min to Zurrieq",
+          "frequency": "Check Tallinja app",
+          "kind": "night"
+        }
+      ]
+    }
+  ],
+  "directLinks": [
+    {
+      "fromHubId": "valletta",
+      "toHubId": "airport-mla",
+      "routeCode": "TD4",
+      "minMinutes": 20,
+      "maxMinutes": 30
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "sliema",
+      "routeCode": "13 / 14 / 16",
+      "minMinutes": 15,
+      "maxMinutes": 25
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "st-julians-paceville",
+      "routeCode": "13 / 14 / 16",
+      "minMinutes": 22,
+      "maxMinutes": 30
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "cirkewwa",
+      "routeCode": "41 / 42",
+      "minMinutes": 60,
+      "maxMinutes": 75
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "mdina",
+      "routeCode": "51 / 52 / 53",
+      "minMinutes": 30,
+      "maxMinutes": 35
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "marsaxlokk",
+      "routeCode": "81 / 85",
+      "minMinutes": 35,
+      "maxMinutes": 45
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "golden-bay-mellieha",
+      "routeCode": "44",
+      "minMinutes": 55,
+      "maxMinutes": 55
+    },
+    {
+      "fromHubId": "valletta",
+      "toHubId": "blue-grotto",
+      "routeCode": "74",
+      "minMinutes": 35,
+      "maxMinutes": 45
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "sliema",
+      "routeCode": "TD3",
+      "minMinutes": 30,
+      "maxMinutes": 35
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "st-julians-paceville",
+      "routeCode": "TD2",
+      "minMinutes": 25,
+      "maxMinutes": 30
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "cirkewwa",
+      "routeCode": "TD1",
+      "minMinutes": 55,
+      "maxMinutes": 65
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "mdina",
+      "routeCode": "201",
+      "minMinutes": 35,
+      "maxMinutes": 45
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "marsaxlokk",
+      "routeCode": "119",
+      "minMinutes": 20,
+      "maxMinutes": 25
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "golden-bay-mellieha",
+      "routeCode": "TD1",
+      "minMinutes": 50,
+      "maxMinutes": 50
+    },
+    {
+      "fromHubId": "airport-mla",
+      "toHubId": "blue-grotto",
+      "routeCode": "201",
+      "minMinutes": 15,
+      "maxMinutes": 20
+    },
+    {
+      "fromHubId": "sliema",
+      "toHubId": "st-julians-paceville",
+      "routeCode": "13 / 14 / 16",
+      "minMinutes": 10,
+      "maxMinutes": 18
+    },
+    {
+      "fromHubId": "sliema",
+      "toHubId": "cirkewwa",
+      "routeCode": "222",
+      "minMinutes": 50,
+      "maxMinutes": 60
+    },
+    {
+      "fromHubId": "sliema",
+      "toHubId": "mdina",
+      "routeCode": "202",
+      "minMinutes": 35,
+      "maxMinutes": 45
+    },
+    {
+      "fromHubId": "sliema",
+      "toHubId": "golden-bay-mellieha",
+      "routeCode": "225",
+      "minMinutes": 45,
+      "maxMinutes": 55
+    },
+    {
+      "fromHubId": "st-julians-paceville",
+      "toHubId": "cirkewwa",
+      "routeCode": "222",
+      "minMinutes": 45,
+      "maxMinutes": 55
+    },
+    {
+      "fromHubId": "st-julians-paceville",
+      "toHubId": "mdina",
+      "routeCode": "202",
+      "minMinutes": 35,
+      "maxMinutes": 40
+    },
+    {
+      "fromHubId": "st-julians-paceville",
+      "toHubId": "golden-bay-mellieha",
+      "routeCode": "225",
+      "minMinutes": 45,
+      "maxMinutes": 55
+    },
+    {
+      "fromHubId": "cirkewwa",
+      "toHubId": "golden-bay-mellieha",
+      "routeCode": "101",
+      "minMinutes": 20,
+      "maxMinutes": 25
+    },
+    {
+      "fromHubId": "cirkewwa",
+      "toHubId": "mdina",
+      "routeCode": "TD1",
+      "minMinutes": 25,
+      "maxMinutes": 30
+    },
+    {
+      "fromHubId": "mdina",
+      "toHubId": "golden-bay-mellieha",
+      "routeCode": "TD1",
+      "minMinutes": 15,
+      "maxMinutes": 20
+    },
+    {
+      "fromHubId": "mdina",
+      "toHubId": "blue-grotto",
+      "routeCode": "201",
+      "minMinutes": 40,
+      "maxMinutes": 40
+    },
+    {
+      "fromHubId": "mgarr-gozo",
+      "toHubId": "victoria-gozo",
+      "routeCode": "301",
+      "minMinutes": 15,
+      "maxMinutes": 15
+    },
+    {
+      "fromHubId": "mgarr-gozo",
+      "toHubId": "marsalforn",
+      "routeCode": "322",
+      "minMinutes": 30,
+      "maxMinutes": 30
+    },
+    {
+      "fromHubId": "mgarr-gozo",
+      "toHubId": "ramla-bay",
+      "routeCode": "322",
+      "minMinutes": 22,
+      "maxMinutes": 22
+    },
+    {
+      "fromHubId": "victoria-gozo",
+      "toHubId": "xlendi",
+      "routeCode": "306",
+      "minMinutes": 10,
+      "maxMinutes": 10
+    },
+    {
+      "fromHubId": "victoria-gozo",
+      "toHubId": "marsalforn",
+      "routeCode": "310",
+      "minMinutes": 12,
+      "maxMinutes": 12
+    },
+    {
+      "fromHubId": "victoria-gozo",
+      "toHubId": "ramla-bay",
+      "routeCode": "302",
+      "minMinutes": 20,
+      "maxMinutes": 20
+    },
+    {
+      "fromHubId": "marsalforn",
+      "toHubId": "ramla-bay",
+      "routeCode": "322",
+      "minMinutes": 18,
+      "maxMinutes": 18
+    }
+  ],
+  "nightCorridors": [
+    {
+      "code": "N11",
+      "corridor": "Paceville & St Julian's to Cirkewwa Ferry via Sliema, Bugibba and Mellieha",
+      "window": "Fri & Sat nights plus public holiday eves, approx. 23:00 to 04:00",
+      "status": "Active",
+      "note": "Verified across 94 stops in the Malta and Gozo GTFS/OSM bus stop network"
+    },
+    {
+      "code": "N13",
+      "corridor": "Valletta to St Julian's & Paceville via Msida, Gzira and Sliema Ferries",
+      "window": "Daily late-evening and weekend night runs, approx. 22:30 to 02:30 (later Fri/Sat)",
+      "status": "Active",
+      "note": "Verified across 53 stops in the Malta and Gozo GTFS/OSM bus stop network"
+    },
+    {
+      "code": "N48",
+      "corridor": "Paceville & St Julian's to Bugibba & Qawra via San Gwann, Mosta and Burmarrad",
+      "window": "Fri & Sat nights, approx. 23:15 to 03:30",
+      "status": "Active",
+      "note": "Verified across 44 stops in the Malta and Gozo GTFS/OSM bus stop network"
+    },
+    {
+      "code": "N91",
+      "corridor": "Paceville & St Julian's to Marsaxlokk & Marsaskala via Valletta, Paola and Zejtun",
+      "window": "Check live Tallinja night planner; southern late corridor supplements Valletta links",
+      "status": "Seasonal / Verify",
+      "note": "Southern night link (verify exact departure in Tallinja app before travelling)"
+    }
+  ],
+  "fares": [
+    {
+      "id": "single-winter",
+      "name": "Single Ticket (Winter)",
+      "price": "EUR 2.00",
+      "validity": "2 hours, unlimited transfers",
+      "includesDirect": false,
+      "note": "Applies 18 October 2026 to 12 June 2027. Pay driver by cash, contactless card, or phone."
+    },
+    {
+      "id": "single-summer",
+      "name": "Single Ticket (Summer)",
+      "price": "EUR 2.50",
+      "validity": "2 hours, unlimited transfers",
+      "includesDirect": false,
+      "note": "Peak season single fare valid across standard daytime routes on Malta and Gozo."
+    },
+    {
+      "id": "night-fare",
+      "name": "Night Bus (N-Routes)",
+      "price": "EUR 3.00",
+      "validity": "Single night journey",
+      "includesDirect": false,
+      "note": "Standard cash/contactless fare for N11, N13, N48, N91 and weekend late-night services."
+    },
+    {
+      "id": "direct-td",
+      "name": "Direct & Airport (TD)",
+      "price": "EUR 3.00 to 3.50",
+      "validity": "One-way limited-stop trip",
+      "includesDirect": true,
+      "note": "EUR 3.00 on TD2, TD3, TD4, TD10, TD13; EUR 3.50 on TD1 Airport to Cirkewwa Gozo Ferry."
+    },
+    {
+      "id": "explore-7",
+      "name": "Tallinja Explore (7 Days)",
+      "price": "EUR 25 adult / EUR 7 child",
+      "validity": "7 consecutive days",
+      "includesDirect": false,
+      "note": "Unlimited standard day and night buses on Malta and Gozo. Child rate covers ages 4 to 10; under 4 free. Does not cover TD routes."
+    },
+    {
+      "id": "explore-plus",
+      "name": "ExplorePlus / Explore Flex",
+      "price": "From EUR 21 (4d) / EUR 27 (7d)",
+      "validity": "4 or 7 consecutive days",
+      "includesDirect": true,
+      "note": "Includes Airport Direct (TD) buses plus standard routes across both islands. Verify current ferry add-on bundles in the Tallinja app."
+    }
+  ],
+  "officialSources": {
+    "allRoutes": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+    "airportDirect": "https://www.publictransport.com.mt/other-services/airport-direct/",
+    "fares": "https://www.publictransport.com.mt/fares-and-tickets/",
+    "tallinjaApp": "https://www.publictransport.com.mt/tallinja-app/",
+    "gozoChannel": "https://www.gozochannel.com/ferry/schedule/",
+    "gozoHighspeed": "https://gozohighspeed.com/pages/schedule",
+    "vallettaFerry": "https://www.vallettaferryservices.com/"
+  }
+}

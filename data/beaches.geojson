@@ -1,0 +1,1026 @@
+{
+  "type": "FeatureCollection",
+  "bbox": [
+    14.1912,
+    35.8234,
+    14.5666,
+    36.0793
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "id": "beach-ramla-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2836,
+          36.0616
+        ]
+      },
+      "properties": {
+        "id": "beach-ramla-bay",
+        "name": "Ramla Bay",
+        "altName": "Ir-Ramla il-Hamra",
+        "locality": "Xaghra",
+        "island": "Gozo",
+        "kind": "Red-sand beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 0,
+        "summary": "Gozo's largest wide golden-red sandy beach backed by terraced valley slopes and Roman villa remains. Blue Flag beach with kiosks and lifeguards in summer.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-san-blas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3005,
+          36.0571
+        ]
+      },
+      "properties": {
+        "id": "beach-san-blas",
+        "name": "San Blas Bay",
+        "altName": null,
+        "locality": "Nadur",
+        "island": "Gozo",
+        "kind": "Red-sand beach",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 0,
+        "summary": "Secluded red-sand cove reached via a steep valley walk from Nadur. Quiet waters ideal for snorkelling.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-dahlet-qorrot",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3167,
+          36.0493
+        ]
+      },
+      "properties": {
+        "id": "beach-dahlet-qorrot",
+        "name": "Dahlet Qorrot",
+        "altName": null,
+        "locality": "Nadur",
+        "island": "Gozo",
+        "kind": "Pebble bay",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 16,
+        "summary": "Sheltered fishing cove with colourful boathouse doors cut into limestone cliffs and calm rocky swimming ledges.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-hondoq-ir-rummien",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3219,
+          36.0281
+        ]
+      },
+      "properties": {
+        "id": "beach-hondoq-ir-rummien",
+        "name": "Hondoq ir-Rummien",
+        "altName": null,
+        "locality": "Qala",
+        "island": "Gozo",
+        "kind": "Sandy beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "SE",
+        "facingDegrees": 135,
+        "exposedWindMaltese": "Xlokk",
+        "shelteredFrom": "NW",
+        "shelteredWindMaltese": "Majjistral",
+        "inletShelterBonus": 10,
+        "summary": "Crystal-clear turquoise bay facing Comino with a small sandy pocket, concrete quay, caves for snorkelling, and small boat trips.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-xlendi-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2159,
+          36.0298
+        ]
+      },
+      "properties": {
+        "id": "beach-xlendi-bay",
+        "name": "Xlendi Bay",
+        "altName": null,
+        "locality": "Munxar",
+        "island": "Gozo",
+        "kind": "Rocky cove",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "SW",
+        "facingDegrees": 225,
+        "exposedWindMaltese": "Lbic",
+        "shelteredFrom": "NE",
+        "shelteredWindMaltese": "Grigal",
+        "inletShelterBonus": 8,
+        "summary": "Dramatic cliff-framed village bay with a tiny sandy inner strip, deep swimming ladders along the rocks, and waterfront restaurants.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-marsalforn-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2588,
+          36.0719
+        ]
+      },
+      "properties": {
+        "id": "beach-marsalforn-bay",
+        "name": "Marsalforn Bay",
+        "altName": null,
+        "locality": "Zebbug (Gozo)",
+        "island": "Gozo",
+        "kind": "Sandy beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 0,
+        "summary": "Gozo's main northern seaside resort bay with a sandy beach strip, flat bathing rocks, dive centres, and seafront promenade.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-xwejni-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2478,
+          36.0785
+        ]
+      },
+      "properties": {
+        "id": "beach-xwejni-bay",
+        "name": "Xwejni Bay & Salt Pans",
+        "altName": null,
+        "locality": "Zebbug (Gozo)",
+        "island": "Gozo",
+        "kind": "Rocky cove",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 0,
+        "summary": "Clear rocky bay famous for shore diving and swimming beside Gozo's centuries-old rock-cut coastal salt pans.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-qbajjar-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2528,
+          36.0752
+        ]
+      },
+      "properties": {
+        "id": "beach-qbajjar-bay",
+        "name": "Qbajjar Bay",
+        "altName": null,
+        "locality": "Zebbug (Gozo)",
+        "island": "Gozo",
+        "kind": "Rocky cove",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 0,
+        "summary": "Calm limestone cove just west of Marsalforn with easy shallow entry and clear water for evening swims.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-wied-il-ghasri",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2286,
+          36.0792
+        ]
+      },
+      "properties": {
+        "id": "beach-wied-il-ghasri",
+        "name": "Wied il-Ghasri",
+        "altName": null,
+        "locality": "Ghasri",
+        "island": "Gozo",
+        "kind": "Pebble bay",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 18,
+        "summary": "Narrow winding limestone sea gorge opening onto a tiny secluded pebble beach, reached down a stone staircase.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-dwejra-inland-sea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1912,
+          36.0532
+        ]
+      },
+      "properties": {
+        "id": "beach-dwejra-inland-sea",
+        "name": "Dwejra Inland Sea & Blue Hole",
+        "altName": null,
+        "locality": "San Lawrenz",
+        "island": "Gozo",
+        "kind": "Natural pool",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "W",
+        "facingDegrees": 270,
+        "exposedWindMaltese": "Punent",
+        "shelteredFrom": "E",
+        "shelteredWindMaltese": "Lvant",
+        "inletShelterBonus": 28,
+        "summary": "Sheltered seawater lagoon linked to the open Mediterranean through a cliff tunnel, right beside the iconic Blue Hole dive basin.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-mgarr-ix-xini",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2712,
+          36.0205
+        ]
+      },
+      "properties": {
+        "id": "beach-mgarr-ix-xini",
+        "name": "Mgarr ix-Xini",
+        "altName": null,
+        "locality": "Ghajnsielem",
+        "island": "Gozo",
+        "kind": "Pebble bay",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "SE",
+        "facingDegrees": 135,
+        "exposedWindMaltese": "Xlokk",
+        "shelteredFrom": "NW",
+        "shelteredWindMaltese": "Majjistral",
+        "inletShelterBonus": 22,
+        "summary": "Steep-walled fjord-like inlet watched over by a 1661 Knights watchtower, known for calm clear swimming and diving.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-wied-il-mielah",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2131,
+          36.0793
+        ]
+      },
+      "properties": {
+        "id": "beach-wied-il-mielah",
+        "name": "Wied il-Mielah",
+        "altName": null,
+        "locality": "Gharb",
+        "island": "Gozo",
+        "kind": "Rocky cove",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NW",
+        "facingDegrees": 315,
+        "exposedWindMaltese": "Majjistral",
+        "shelteredFrom": "SE",
+        "shelteredWindMaltese": "Xlokk",
+        "inletShelterBonus": 0,
+        "summary": "Spectacular natural limestone sea arch along Gozo's wild north-west cliffs with deep-water swimming in calm weather.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-blue-lagoon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3243,
+          36.0135
+        ]
+      },
+      "properties": {
+        "id": "beach-blue-lagoon",
+        "name": "Blue Lagoon",
+        "altName": null,
+        "locality": "Comino",
+        "island": "Comino",
+        "kind": "Lagoon",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "W",
+        "facingDegrees": 270,
+        "exposedWindMaltese": "Punent",
+        "shelteredFrom": "E",
+        "shelteredWindMaltese": "Lvant",
+        "inletShelterBonus": 12,
+        "summary": "Iconic shallow white-sand turquoise channel between Comino and Cominotto. Reached by regular shuttle boats from Cirkewwa, Marfa, and Mgarr.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-crystal-lagoon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3277,
+          36.0085
+        ]
+      },
+      "properties": {
+        "id": "beach-crystal-lagoon",
+        "name": "Crystal Lagoon",
+        "altName": null,
+        "locality": "Comino",
+        "island": "Comino",
+        "kind": "Lagoon",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "SW",
+        "facingDegrees": 225,
+        "exposedWindMaltese": "Lbic",
+        "shelteredFrom": "NE",
+        "shelteredWindMaltese": "Grigal",
+        "inletShelterBonus": 14,
+        "summary": "Deep cliff-ringed azure bay south of the Blue Lagoon with sea caves, ideal for boat mooring, cliff jumping, and snorkelling.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-santa-marija",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3372,
+          36.0171
+        ]
+      },
+      "properties": {
+        "id": "beach-santa-marija",
+        "name": "Santa Marija Bay",
+        "altName": null,
+        "locality": "Comino",
+        "island": "Comino",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 0,
+        "summary": "Peaceful north-facing sandy beach on Comino, far quieter than the Blue Lagoon and served by a small ferry jetty.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-san-niklaw",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3316,
+          36.0176
+        ]
+      },
+      "properties": {
+        "id": "beach-san-niklaw",
+        "name": "San Niklaw Bay",
+        "altName": null,
+        "locality": "Comino",
+        "island": "Comino",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NW",
+        "facingDegrees": 315,
+        "exposedWindMaltese": "Majjistral",
+        "shelteredFrom": "SE",
+        "shelteredWindMaltese": "Xlokk",
+        "inletShelterBonus": 0,
+        "summary": "Sheltered sandy inlet along north-west Comino with shallow turquoise water.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-golden-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3444,
+          35.9337
+        ]
+      },
+      "properties": {
+        "id": "beach-golden-bay",
+        "name": "Golden Bay",
+        "altName": "Ir-Ramla tal-Mixquqa",
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "W",
+        "facingDegrees": 270,
+        "exposedWindMaltese": "Punent",
+        "shelteredFrom": "E",
+        "shelteredWindMaltese": "Lvant",
+        "inletShelterBonus": 0,
+        "summary": "One of Malta's most popular wide sandy beaches with sunset views, Blue Flag water quality, watersports, and direct bus access.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-ghajn-tuffieha",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3451,
+          35.9293
+        ]
+      },
+      "properties": {
+        "id": "beach-ghajn-tuffieha",
+        "name": "Ghajn Tuffieha (Riviera Bay)",
+        "altName": "Riviera Bay",
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Red-sand beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "W",
+        "facingDegrees": 270,
+        "exposedWindMaltese": "Punent",
+        "shelteredFrom": "E",
+        "shelteredWindMaltese": "Lvant",
+        "inletShelterBonus": 0,
+        "summary": "Protected terracotta-cliff sandy bay beneath a Knights watchtower, reached down a scenic 200-step path.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-gnejna-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3435,
+          35.9206
+        ]
+      },
+      "properties": {
+        "id": "beach-gnejna-bay",
+        "name": "Gnejna Bay",
+        "altName": null,
+        "locality": "Mgarr",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "W",
+        "facingDegrees": 270,
+        "exposedWindMaltese": "Punent",
+        "shelteredFrom": "E",
+        "shelteredWindMaltese": "Lvant",
+        "inletShelterBonus": 0,
+        "summary": "Tranquil clay-slope sandy bay south of Ghajn Tuffieha with traditional limestone boathouses and flat rocky ledges.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-mellieha-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3515,
+          35.9693
+        ]
+      },
+      "properties": {
+        "id": "beach-mellieha-bay",
+        "name": "Mellieha Bay (Ghadira)",
+        "altName": "Ghadira Bay",
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 8,
+        "summary": "Malta's longest family-friendly sandy beach with gentle knee-deep entry, Blue Flag certification, and beach bars.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-paradise-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3329,
+          35.9818
+        ]
+      },
+      "properties": {
+        "id": "beach-paradise-bay",
+        "name": "Paradise Bay",
+        "altName": null,
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "NW",
+        "facingDegrees": 315,
+        "exposedWindMaltese": "Majjistral",
+        "shelteredFrom": "SE",
+        "shelteredWindMaltese": "Xlokk",
+        "inletShelterBonus": 8,
+        "summary": "Sheltered sandy cove near Cirkewwa overlooking Gozo and Comino with clear blue water and beach facilities.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-armier-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3563,
+          35.9896
+        ]
+      },
+      "properties": {
+        "id": "beach-armier-bay",
+        "name": "Armier Bay & Little Armier",
+        "altName": null,
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "N",
+        "facingDegrees": 0,
+        "exposedWindMaltese": "Tramuntana",
+        "shelteredFrom": "S",
+        "shelteredWindMaltese": "Nofsinhar",
+        "inletShelterBonus": 0,
+        "summary": "Twin clear-water sandy bays on Malta's northern Marfa peninsula facing Comino, popular with locals.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-coral-lagoon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3646,
+          35.9936
+        ]
+      },
+      "properties": {
+        "id": "beach-coral-lagoon",
+        "name": "Coral Lagoon",
+        "altName": null,
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Natural pool",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 0,
+        "summary": "Natural collapsed sea-cave lagoon on L-Ahrax point, famous for kayaking through the sea arch and clear deep water.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-imgiebah-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3822,
+          35.9679
+        ]
+      },
+      "properties": {
+        "id": "beach-imgiebah-bay",
+        "name": "Imgiebah Bay (Selmun)",
+        "altName": "Selmun Bay",
+        "locality": "Mellieha",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 0,
+        "summary": "Untouched wild sandy cove below Selmun Palace with no commercial development and unspoiled Mediterranean views.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-mistra-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3911,
+          35.9596
+        ]
+      },
+      "properties": {
+        "id": "beach-mistra-bay",
+        "name": "Mistra Bay",
+        "altName": null,
+        "locality": "St Paul's Bay",
+        "island": "Malta",
+        "kind": "Pebble bay",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "E",
+        "facingDegrees": 90,
+        "exposedWindMaltese": "Lvant",
+        "shelteredFrom": "W",
+        "shelteredWindMaltese": "Punent",
+        "inletShelterBonus": 16,
+        "summary": "Sheltered pebble bay tucked between green hillsides with calm water and seaside restaurants.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-bugibba-perched",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4159,
+          35.9511
+        ]
+      },
+      "properties": {
+        "id": "beach-bugibba-perched",
+        "name": "Bugibba Perched Beach",
+        "altName": null,
+        "locality": "St Paul's Bay",
+        "island": "Malta",
+        "kind": "Perched beach",
+        "blueFlag": true,
+        "rank": 2,
+        "facing": "NW",
+        "facingDegrees": 315,
+        "exposedWindMaltese": "Majjistral",
+        "shelteredFrom": "SE",
+        "shelteredWindMaltese": "Xlokk",
+        "inletShelterBonus": 0,
+        "summary": "Blue Flag sandy terrace set above the Bugibba rocky seafront with safe ladders directly into deep clear water.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-st-georges-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4878,
+          35.9259
+        ]
+      },
+      "properties": {
+        "id": "beach-st-georges-bay",
+        "name": "St George's Bay",
+        "altName": null,
+        "locality": "St Julian's",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 8,
+        "summary": "Central Blue Flag sandy beach in St Julian's, steps from hotels, restaurants, and waterfront clubs.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-balluta-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4945,
+          35.9146
+        ]
+      },
+      "properties": {
+        "id": "beach-balluta-bay",
+        "name": "Balluta Bay",
+        "altName": null,
+        "locality": "St Julian's",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 0,
+        "summary": "Picture-book urban bay framed by Art Nouveau architecture and the Carmelite church, with a sandy pocket and rocky ledges.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-fond-ghadir",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5042,
+          35.9154
+        ]
+      },
+      "properties": {
+        "id": "beach-fond-ghadir",
+        "name": "Fond Ghadir & Exiles",
+        "altName": null,
+        "locality": "Sliema",
+        "island": "Malta",
+        "kind": "Rocky cove",
+        "blueFlag": true,
+        "rank": 1,
+        "facing": "NE",
+        "facingDegrees": 45,
+        "exposedWindMaltese": "Grigal",
+        "shelteredFrom": "SW",
+        "shelteredWindMaltese": "Lbic",
+        "inletShelterBonus": 0,
+        "summary": "Sliema's signature flat limestone promenade with rock-cut Victorian Roman baths, ladders, and Blue Flag swimming zones.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-st-peters-pool",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5621,
+          35.8331
+        ]
+      },
+      "properties": {
+        "id": "beach-st-peters-pool",
+        "name": "St Peter's Pool",
+        "altName": null,
+        "locality": "Marsaxlokk",
+        "island": "Malta",
+        "kind": "Natural pool",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "SE",
+        "facingDegrees": 135,
+        "exposedWindMaltese": "Xlokk",
+        "shelteredFrom": "NW",
+        "shelteredWindMaltese": "Majjistral",
+        "inletShelterBonus": 0,
+        "summary": "Natural flat-rock limestone amphitheatre on the Delimara peninsula with luminous emerald-blue water for swimming and snorkelling.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-kalanka-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5594,
+          35.8234
+        ]
+      },
+      "properties": {
+        "id": "beach-kalanka-bay",
+        "name": "Il-Kalanka Bay",
+        "altName": null,
+        "locality": "Marsaxlokk",
+        "island": "Malta",
+        "kind": "Rocky cove",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "S",
+        "facingDegrees": 180,
+        "exposedWindMaltese": "Nofsinhar",
+        "shelteredFrom": "N",
+        "shelteredWindMaltese": "Tramuntana",
+        "inletShelterBonus": 0,
+        "summary": "Quieter neighbouring limestone cove south of St Peter's Pool with sculpted white rocks and crystal-clear water.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-pretty-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5284,
+          35.8235
+        ]
+      },
+      "properties": {
+        "id": "beach-pretty-bay",
+        "name": "Pretty Bay",
+        "altName": null,
+        "locality": "Birzebbuga",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "SE",
+        "facingDegrees": 135,
+        "exposedWindMaltese": "Xlokk",
+        "shelteredFrom": "NW",
+        "shelteredWindMaltese": "Majjistral",
+        "inletShelterBonus": 10,
+        "summary": "Wide southern sandy bay lined with cafes, playgrounds, and a palm-shaded seafront promenade.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-st-thomas-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5666,
+          35.8548
+        ]
+      },
+      "properties": {
+        "id": "beach-st-thomas-bay",
+        "name": "St Thomas Bay",
+        "altName": null,
+        "locality": "Marsaskala",
+        "island": "Malta",
+        "kind": "Sandy beach",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "E",
+        "facingDegrees": 90,
+        "exposedWindMaltese": "Lvant",
+        "shelteredFrom": "W",
+        "shelteredWindMaltese": "Punent",
+        "inletShelterBonus": 0,
+        "summary": "Broad eastern bay near Marsaskala combining sandy patches, flat white Munxar cliffs, and windsurfing water.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-ghar-lapsi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4246,
+          35.8271
+        ]
+      },
+      "properties": {
+        "id": "beach-ghar-lapsi",
+        "name": "Ghar Lapsi",
+        "altName": null,
+        "locality": "Siggiewi",
+        "island": "Malta",
+        "kind": "Natural pool",
+        "blueFlag": false,
+        "rank": 1,
+        "facing": "SW",
+        "facingDegrees": 225,
+        "exposedWindMaltese": "Lbic",
+        "shelteredFrom": "NE",
+        "shelteredWindMaltese": "Grigal",
+        "inletShelterBonus": 16,
+        "summary": "Sheltered emerald natural swimming inlet below Malta's south-west cliffs, famed for snorkelling caves and rock-side seafood spots.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-fomm-ir-rih",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3372,
+          35.9073
+        ]
+      },
+      "properties": {
+        "id": "beach-fomm-ir-rih",
+        "name": "Fomm ir-Rih",
+        "altName": null,
+        "locality": "Mgarr",
+        "island": "Malta",
+        "kind": "Pebble bay",
+        "blueFlag": false,
+        "rank": 2,
+        "facing": "W",
+        "facingDegrees": 270,
+        "exposedWindMaltese": "Punent",
+        "shelteredFrom": "E",
+        "shelteredWindMaltese": "Lvant",
+        "inletShelterBonus": 0,
+        "summary": "Wild, secluded pebble bay beneath towering tilted limestone cliffs on Malta's west coast, reached on foot down a rocky trail.",
+        "url": "https://www.maltakings.com/pulse"
+      }
+    }
+  ]
+}
